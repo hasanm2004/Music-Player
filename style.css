@@ -1,0 +1,42 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#121212;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.player{
+    background:#1e1e1e;
+    padding:25px;
+    border-radius:15px;
+    width:400px;
+    text-align:center;
+}
+
+button{
+    padding:10px 15px;
+    margin:10px;
+    font-size:20px;
+    cursor:pointer;
+}
+
+input[type="range"]{
+    width:100%;
+}
+
+ul{
+    list-style:none;
+    padding:0;
+}
+
+li{
+    padding:10px;
+    cursor:pointer;
+}
+
+li:hover{
+    background:#333;
+}
